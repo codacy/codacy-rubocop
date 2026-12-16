@@ -7,6 +7,7 @@
 !/docs
 !/doc_generation
 !/scripts
+!/lint_without_missing_gems.rb
 
 # Ignore unnecessary files inside allowed directories
 # This should go after the allowed directories

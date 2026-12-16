@@ -43,6 +43,7 @@ COPY --from=doc-generator /doc_generator/docs /docs
 RUN adduser --uid 2004 --disabled-password --gecos "" docker
 RUN chown -R docker:docker /usr/local/bundle
 COPY target/universal/stage/ /workdir/
+COPY lint_without_missing_gems.rb /workdir/
 RUN chmod +x /workdir/bin/codacy-rubocop
 USER docker
 WORKDIR /workdir
