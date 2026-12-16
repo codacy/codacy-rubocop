@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <checkstyle version="4.3">
     <file name="missing_gems.rb">
-        <error source="Performance_Detect" line="3" message="Use `detect` instead of `select.first`." severity="warning" />
+        <error source="Performance_Detect" line="3" message="Use `find` instead of `select.first`." severity="warning" />
     </file>
 </checkstyle>

@@ -153,7 +153,6 @@ object Rubocop extends Tool {
       "--no-parallel",
       "--require",
       "/workdir/lint_without_missing_gems.rb",
-      "--ignore-unrecognized-cops",
       "-f",
       "json",
       "-o",
