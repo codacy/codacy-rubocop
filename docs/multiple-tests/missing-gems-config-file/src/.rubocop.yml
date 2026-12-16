@@ -1,0 +1,9 @@
+require:
+  - rubocop-codacy-missing
+plugins:
+  - rubocop-performance
+  - rubocop-codacy-missing-plugin
+inherit_gem:
+  rubocop-codacy-missing-config: config/default.yml
+CodacyMissing/SomeCop:
+  Enabled: true

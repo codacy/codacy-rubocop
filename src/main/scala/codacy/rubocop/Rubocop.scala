@@ -147,7 +147,17 @@ object Rubocop extends Tool {
           file.toString
       }
 
-    List("rubocop", "--force-exclusion", "--no-parallel", "-f", "json", "-o", outputFilePath.toAbsolutePath.toString) ++ configFileOptions ++ patternsCmd ++ filesCmd
+    List(
+      "rubocop",
+      "--force-exclusion",
+      "--no-parallel",
+      "--require",
+      "/workdir/lint_without_missing_gems.rb",
+      "-f",
+      "json",
+      "-o",
+      outputFilePath.toAbsolutePath.toString
+    ) ++ configFileOptions ++ patternsCmd ++ filesCmd
   }
 
   private[this] lazy val resultFilePath =
